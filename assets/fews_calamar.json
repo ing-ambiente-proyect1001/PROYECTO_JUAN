@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:59:50.823Z",
+  "updatedAt": "2026-12-02T12:39:20.093Z",
   "station": "29037020",
   "resumenLectura": {
     "fechaHora": "2026-12-01T06:00:00",
@@ -12,15 +12,9 @@
     "tendencia": "baja",
     "cambioTexto": "Bajó 4 cm vs. lectura anterior",
     "calculadoPor": "scripts/update-fews.mjs",
-    "calculadoEn": "2026-12-02T02:59:50.822Z"
+    "calculadoEn": "2026-12-02T12:39:20.093Z"
   },
   "records": [
-    {
-      "f": "2026-11-01T18:00:00",
-      "n": 529,
-      "u": "2026-11-01T18:00:00",
-      "s": 1
-    },
     {
       "f": "2026-11-02T06:00:00",
       "n": 530,
