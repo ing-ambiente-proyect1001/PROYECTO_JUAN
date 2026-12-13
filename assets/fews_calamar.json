@@ -1,26 +1,20 @@
 {
-  "updatedAt": "2026-12-13T05:44:03.440Z",
+  "updatedAt": "2026-12-13T16:11:10.322Z",
   "station": "29037020",
   "resumenLectura": {
-    "fechaHora": "2026-12-12T06:00:00",
+    "fechaHora": "2026-12-13T06:00:00",
     "nivelCm": 403,
     "nivelMetros": 4.03,
-    "nivelPrevioCm": 391,
-    "deltaCm": 12,
-    "variacion24hCm": 16,
-    "flecha": "▲",
-    "tendencia": "sube",
-    "cambioTexto": "Subió 12 cm vs. lectura anterior",
+    "nivelPrevioCm": 403,
+    "deltaCm": 0,
+    "variacion24hCm": 0,
+    "flecha": "▬",
+    "tendencia": "sin_cambio",
+    "cambioTexto": "Sin cambio",
     "calculadoPor": "scripts/update-fews.mjs",
-    "calculadoEn": "2026-12-13T05:44:03.439Z"
+    "calculadoEn": "2026-12-13T16:11:10.321Z"
   },
   "records": [
-    {
-      "f": "2026-11-12T18:00:00",
-      "n": 553,
-      "u": "2026-11-12T18:00:00",
-      "s": 1
-    },
     {
       "f": "2026-11-13T06:00:00",
       "n": 552,
@@ -373,6 +367,18 @@
       "f": "2026-12-12T06:00:00",
       "n": 403,
       "u": "2026-12-12T06:00:00",
+      "s": 1
+    },
+    {
+      "f": "2026-12-12T18:00:00",
+      "n": 403,
+      "u": "2026-12-12T18:00:00",
+      "s": 1
+    },
+    {
+      "f": "2026-12-13T06:00:00",
+      "n": 403,
+      "u": "2026-12-13T06:00:00",
       "s": 1
     }
   ]
